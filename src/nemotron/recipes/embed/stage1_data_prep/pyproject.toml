@@ -4,7 +4,7 @@ version = "0.0.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "data-designer-retrieval-sdg",
-    "data-designer==0.9.4",
+    "data-designer==1.0.1",
     "omegaconf>=2.3.0",
     "pydantic-settings>=2.0.0",
     "torch>=2.10.0,<2.11.0",

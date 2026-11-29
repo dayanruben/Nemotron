@@ -5,7 +5,7 @@ requires-python = ">=3.12"
 dependencies = [
     "data-designer-retrieval-sdg[multimodal]",
     # Released core; the public plugin owns strict structured-response parsing.
-    "data-designer==0.9.4",
+    "data-designer==1.0.1",
     "omegaconf>=2.3.0",
     "pydantic-settings>=2.0.0",
 ]
