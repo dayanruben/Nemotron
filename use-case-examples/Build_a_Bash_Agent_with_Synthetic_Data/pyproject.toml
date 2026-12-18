@@ -14,7 +14,7 @@ dependencies = [
 
 [project.optional-dependencies]
 generation = [
-    "data-designer==0.7.0",
+    "data-designer==0.9.7",
     "scikit-learn>=1.8,<1.9",
 ]
 api = [

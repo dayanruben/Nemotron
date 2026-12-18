@@ -17,7 +17,7 @@ The generation pins in [`pyproject.toml`](pyproject.toml) / [`uv.lock`](uv.lock)
 |---|---:|
 | uv | 0.11.25 |
 | Python | 3.12 |
-| NeMo Data Designer | 0.7.0 |
+| NeMo Data Designer | 0.9.7 |
 | NeMo Gym | 0.3.0 |
 | LangGraph CLI | 0.4.30 |
 | PyTorch / torchvision | 2.10.0 / 0.25.0 |
